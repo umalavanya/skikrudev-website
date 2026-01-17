@@ -1,0 +1,48 @@
+:root {
+    /* Default color palette */
+    --primary-color: #2563eb;
+    --secondary-color: #7c3aed;
+    --accent-color: #06b6d4;
+    --text-color: #1f2937;
+    --bg-color: #ffffff;
+    --card-bg: #f8fafc;
+    --header-bg: #ffffff;
+    --footer-bg: #0f172a;
+    --footer-text: #cbd5e1;
+    --border-color: #e2e8f0;
+
+    /* Animation variables */
+    --animation-duration: 20s;
+}
+
+[data-theme="dark"] {
+    --text-color: #f1f5f9;
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --header-bg: #1e293b;
+    --border-color: #334155;
+}
+
+[data-theme="blue"] {
+    --primary-color: #3b82f6;
+    --secondary-color: #1d4ed8;
+    --accent-color: #0ea5e9;
+}
+
+[data-theme="green"] {
+    --primary-color: #10b981;
+    --secondary-color: #059669;
+    --accent-color: #34d399;
+}
+
+[data-theme="purple"] {
+    --primary-color: #8b5cf6;
+    --secondary-color: #7c3aed;
+    --accent-color: #a78bfa;
+}
+
+[data-theme="orange"] {
+    --primary-color: #f97316;
+    --secondary-color: #ea580c;
+    --accent-color: #fb923c;
+}
